@@ -1,5 +1,7 @@
 # dotquery - A Universal Proxy Class for Python
 
+[![PyPI version](https://badge.fury.io/py/dotquery.svg)](https://badge.fury.io/py/dotquery)
+
 `dotquery` provides a versatile `Proxy` class that wraps Python objects (dictionaries, lists, strings, and more) to allow for unified, chainable, dot-notation access to their elements.
 
 It is particularly useful for navigating complex, nested data structures, such as those found in API responses or configuration files, without verbose key/index lookups.

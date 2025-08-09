@@ -20,9 +20,8 @@ classifiers = [
     "Topic :: Utilities",
 ]
 dependencies = [
-    "requests",
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/gaojingyu/dotquery" # 假设的 URL，您可以之后修改
+"Homepage" = "https://pypi.org/project/dotquery/"
 "Bug Tracker" = "https://github.com/gaojingyu/dotquery/issues" # 假设的 URL
