@@ -19,11 +19,13 @@ It is particularly useful for navigating complex, nested data structures, such a
 
 ## Installation
 
-This is a single-file utility. Simply place `dotquery.py` in your project. It has one external dependency, `requests`.
+Install the package directly from PyPI:
 
 ```bash
-pip install requests
+pip install dotquery
 ```
+
+The core `Proxy` class has **no external dependencies**.
 
 ## Usage
 
@@ -82,11 +84,11 @@ print(p_url.fragment.query.user._)   # Output: 'test'
 
 ### Advanced Example: `requests.Request`
 
-`dotquery` makes inspecting `requests` objects incredibly simple.
+`dotquery` makes inspecting `requests` objects incredibly simple. Note that to run this specific example, you will need to install `requests` separately (`pip install requests`).
 
 ```python
 import requests
-from dotquery import Proxy, assert_eq
+from dotquery import Proxy
 
 # 1. Create a request
 url = "https://example.com/api#/profile?user=test"
